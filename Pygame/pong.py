@@ -14,8 +14,15 @@ def update_screen():
     pg.display.update()
 
 def update_ball_position():
-    ball.x += ball_speed_x
-    ball.y += ball_speed_y
+    global ball_direction_x, ball_direction_y
+    ball.x += ball_speed_x * ball_direction_x
+    ball.y += ball_speed_y * ball_direction_y
+
+    if ball.right >= screen_rect.right or ball.left <= screen_rect.left:
+        ball_direction_x *= -1
+
+    if ball.top <= screen_rect.top or ball.bottom >= screen_rect.bottom:
+        ball_direction_y *= -1
 
 # Initialiaze pygame graphics
 pg.init()
