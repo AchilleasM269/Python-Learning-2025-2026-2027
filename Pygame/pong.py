@@ -48,9 +48,17 @@ def update_ball_position():
 
 def update_player_1_pos():
     player_1.y += player_1_speed_y
+    if player_1.top <= screen_rect.top:
+        player_1.top = screen_rect.top
+    if player_1.bottom >= screen_rect.bottom:
+            player_1.bottom = screen_rect.bottom
 
 def update_player_2_pos():
     player_2.y += player_2_speed_y
+    if player_2.top <= screen_rect.top:
+            player_2.top = screen_rect.top
+    if player_2.bottom >= screen_rect.bottom:
+        player_2.bottom = screen_rect.bottom
 
 # Initialiaze pygame graphics
 pg.init()
