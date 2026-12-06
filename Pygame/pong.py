@@ -39,6 +39,10 @@ def update_ball_position():
     global ball_direction_x, ball_direction_y
     ball.x += ball_speed_x * ball_direction_x
     ball.y += ball_speed_y * ball_direction_y
+    if ball.colliderect(player_1):
+        ball_direction_x *= -1
+    if ball.colliderect(player_2):
+         ball_direction_x *= -1
 
     if ball.right >= screen_rect.right or ball.left <= screen_rect.left:
         ball_direction_x *= -1
@@ -91,7 +95,4 @@ while running:
     update_player_1_pos()
     update_player_2_pos()
     update_screen()
-
-
-    
     clock.tick(60)
