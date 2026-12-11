@@ -43,12 +43,6 @@ def update_ball_position():
         ball_direction_x *= -1
     if ball.colliderect(player_2):
          ball_direction_x *= -1
-    if ball.right >= screen_rect.right:
-        last_winner = "player_1"
-        ball.center = screen_rect.center
-        ball_direction_y = 0
-        ball_direction_x = -6
-    
 
     if ball.right >= screen_rect.right or ball.left <= screen_rect.left:
         ball_direction_x *= -1
