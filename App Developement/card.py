@@ -20,3 +20,7 @@ st.title(f"{emoji}{name}")
 col1, col2 = st.columns(2)
 col1.metric("Age", age)
 col2.metric("Hobby", hobby)
+if age < 18:
+    st.info(f"In {18-age} years you will become an adult!")
+    if st.button("🎉Celebrate!"):
+        st.balloons()
