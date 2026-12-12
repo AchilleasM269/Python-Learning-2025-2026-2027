@@ -4,7 +4,7 @@ import random
 st.title("🍔What will I eat today?")
 st.write("You can't choose what to eat? Let the app choose for you!")
 
-text = st.text_input("Enter your choices(One in each line!)")
+text = st.text_area("Enter your choices!")
 
 options = []
 
