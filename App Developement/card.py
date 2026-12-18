@@ -4,7 +4,7 @@ st.sidebar.title("Your information")
 name = st.sidebar.text_input("What's your name?")
 age = st.sidebar.slider("How old are you?", 10, 50, 20)
 hobby = st.sidebar.selectbox("What is your favorite hobby?",
-["Volleyball", "Football", "Basketball", "Tennis", "Swimming"])
+["Volleyball", "Football", "Basketball", "Tennis", "Swimming", "Chess"])
 emoji = st.sidebar.radio("Choose an emoji",
 ["😎","🚀","🎮","⚽","🎧" ],
 horizontal=True
